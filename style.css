@@ -1,0 +1,98 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* creez dreptunghiul (canvas-ul) */
+#canvas-container {
+  width: 800px;
+  height: 500px;
+  margin: 0 auto;
+  border: 2px solid #ffffff;
+  background: #222;
+  position: relative;
+  overflow: hidden; /* tot ce iasa din dreptunghi nu se vede */
+}
+
+/* PIXI canvas inside container */
+#canvas-container canvas {
+  display: block;
+}
+
+/* Textele din stanga sus la drepturnghi */
+#hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: row;
+  pointer-events: none; /* pentru a nu bloca click-urile pe canvas */
+}
+
+/* Pentru textele din coltul stanga sus */
+.hud-box {
+  background: #f5f5f5;
+  color: #000;
+  border-right: 1px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 4px 8px;
+  min-width: 200px;
+}
+
+.hud-title {
+  font-size: 10px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.hud-value {
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* controalele (butoanele) de jos */
+.controls {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.control-group {
+  text-align: center;
+}
+
+.buttons-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  background: #444;
+  color: #fff;
+}
+
+button:hover {
+  background: #666;
+}
+
+.controls p {
+  margin-top: 8px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- pentru se adapteaza la latimea device-ului, pentru telefon -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Falling Shapes Test</title>
+
+  <link rel="stylesheet" href="style.css">
+  <!-- incarc Pixi.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.4.0/pixi.min.js"></script>
+  
+  <!-- incarc fisierele .js -->
+  <script src="utils.js"></script>
+
+  <script src="shape.js"></script>
+  <script src="circle.js"></script>
+  <script src="ellipse.js"></script>
+  <script src="polygon.js"></script>
+  <script src="star.js"></script>
+  <script src="irregularShape.js"></script>
+
+  <script src="shapeFactory.js"></script>
+  <script src="fallingShapesGame.js"></script>
+</head>
+<body>
+
+  <h1>Falling Shapes Test</h1>
+
+  <!-- containerul in care se adauga canvas-ul Pixi -->
+  <div id="canvas-container"> 
+    <div id="hud">
+      <div class="hud-box">
+        <div class="hud-title">NUMBER OF CURRENT SHAPES</div>
+        <div class="hud-value" id="shapeCount">0</div>
+      </div>
+      <div class="hud-box">
+        <div class="hud-title">SURFACE AREA OCCUPIED BY SHAPES</div>
+        <div class="hud-value"><span id="shapeArea">0</span> px²</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- controalele de jos (butoanele din cerinte) -->
+  <div class="controls">
+    <div class="control-group">
+      <div class="buttons-row">
+        <button id="spawnMinus">−</button>
+        <span id="spawnRateText">1</span>
+        <button id="spawnPlus">+</button>
+      </div>
+      <p>NUMBER OF SHAPES PER SECOND</p>
+    </div>
+
+    <div class="control-group">
+      <div class="buttons-row">
+        <button id="gravityMinus">−</button>
+        <span id="gravityText">500</span>
+        <button id="gravityPlus">+</button>
+      </div>
+      <p>GRAVITY VALUE</p>
+    </div>
+  </div>
+
+  <!-- pornesc aplicatia -->
+  <script src="app.js"></script>
+</body>
+</html>
